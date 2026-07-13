@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DANA ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bienvenida">
+    <h1>Hola, DANA ❤️</h1>
+    <p>Tengo una sorpresa para ti...</p>
+
+    <button onclick="entrar()">
+        Comenzar 💖
+    </button>
+</div>
+<div id="contenido" style="display:none;">
+    <h1>Para DANA ❤️</h1>
+    <h2>Tiempo desde que comenzó nuestra historia ❤️</h2>
+<p id="contador"></p>
+
+    <p>
+        Esta página la hice con todo mi cariño para ti.
+        Gracias por existir y por hacer mis días mucho más felices.
+    </p>
+
+    <button onclick="mostrarCarta()">
+        Ábreme ❤️
+    </button>
+
+    <div id="carta" style="display:none; margin-top:25px;">
+      <img src="imagenes/foto.jpg" alt="Nuestra foto" width="250" style="border-radius:20px; margin-bottom:20px;">
+        <h2>Mi carta para ti 💌</h2>
+
+        <p>
+            Desde que llegaste a mi vida, todo tiene más sentido.
+            Gracias por hacerme sonreír, por estar conmigo y por ser una persona tan especial.
+            Te amo muchísimo, DANAHE… ❤️
+        </p>
+    </div>
+    <button onclick="verVideo()">
+    Ver nuestra historia 🎥❤️
+</button>
+
+<div id="videoContainer" style="display:none; margin-top:25px;">
+    <video id="video" width="320" controls>
+        <source src="Nuestro_video_mus2.mp4" type="video/mp4">
+    </video>
+    <p id="mensajeVideo">
+    Cuenta una leyenda que todos nacemos con un hilo rojo invisible, atado a la persona que amaremos por siempre; sin importar el tiempo, el lugar o la circunstancia, el hilo se podrá estirar, contraer o enredar, pero jamás romperse. ❤️
+</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
